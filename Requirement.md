@@ -10,7 +10,7 @@ https://docs.aws.amazon.com/codedeploy/latest/userguide/integrations-partners-gi
 Python 3 + Django
 
 ### Data Base: 
-MongoDB
+MongoDB: MongoDB on Django -> djongo
 
 ### Distributed Web-crawling: Scrapy + Docker:
 
